@@ -29,6 +29,6 @@
     "check:env": "migenv check"
   },
   "devDependencies": {
-    "migenv": "^0.3.0"
+    "migenv": "^0.4.0"
   }
 }
